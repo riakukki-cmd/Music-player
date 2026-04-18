@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Deck Console</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="console-shell">
+      <div class="dj-lights">
+        <span class="light-beam beam-a"></span>
+        <span class="light-beam beam-b"></span>
+        <span class="light-beam beam-c"></span>
+      </div>
+      <div class="disco-ball" id="disco-ball" aria-hidden="true">
+        <div class="disco-ball-core">
+          <span class="mirror-grid"></span>
+        </div>
+        <span class="disco-ball-rope"></span>
+      </div>
+
+      <section class="console">
+        <div class="console-brandbar">
+          <div class="brand-cluster">
+            <span class="brand-mark">ND</span>
+            <div class="brand-copy">
+              <strong>Night Drive Systems</strong>
+              <span>Performance Deck Interface</span>
+            </div>
+          </div>
+          <div class="brand-status">
+            <span>Deck A Online</span>
+            <span class="status-pill">Club Mode</span>
+          </div>
+        </div>
+
+        <div class="console-grid">
+          <section class="deck-panel" aria-label="Vinyl deck">
+            <div class="deck-topline">
+              <span>Deck A</span>
+              <span class="deck-mode">Performance Vinyl</span>
+              <span class="status-lamp" id="status-lamp"></span>
+            </div>
+
+            <div class="turntable">
+              <div class="platter-frame"></div>
+              <div class="vinyl-halo"></div>
+              <div class="record-shell">
+                <div class="record" id="record">
+                  <div class="record-groove groove-a"></div>
+                  <div class="record-groove groove-b"></div>
+                  <div class="record-groove groove-c"></div>
+                  <div class="record-groove groove-d"></div>
+                  <div class="cover-core">
+                    <div class="cover-art" id="cover-art" aria-label="Album art"></div>
+                    <div class="needle-pin"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="tone-arm">
+                <span class="tone-arm-bar"></span>
+                <span class="tone-arm-head"></span>
+              </div>
+            </div>
+
+            <div class="deck-signature">Riya's DJ</div>
+
+            <div class="deck-wave-panel">
+              <div class="wave-display" id="wave-display" aria-hidden="true"></div>
+            </div>
+
+            <section class="deck-volume-panel module-card">
+              <div class="module-header">
+                <span>Deck Volume</span>
+                <span id="volume-readout">70%</span>
+              </div>
+              <div class="deck-volume-row">
+                <button id="volume-down-btn" class="mini-btn" aria-label="Volume down">-</button>
+                <div class="deck-slider-wrap">
+                  <input
+                    id="volume-slider"
+                    class="deck-volume-slider"
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="70"
+                    aria-label="Volume slider"
+                  />
+                  <div class="deck-volume-track"></div>
+                </div>
+                <button id="volume-up-btn" class="mini-btn" aria-label="Volume up">+</button>
+              </div>
+            </section>
+          </section>
+
+          <section class="control-panel" aria-label="Mixer controls">
+            <div class="screen-panel">
+              <div class="screen-topline">
+                <p class="panel-kicker">Night Drive Desk</p>
+                <span class="screen-badge">Master Output</span>
+              </div>
+              <div class="display-screen">
+                <p class="screen-label">Now Playing</p>
+                <h1 id="song-title">Let It Happen</h1>
+                <p class="song-artist" id="song-artist">Tame Impala</p>
+              </div>
+            </div>
+
+            <div class="mixer-grid">
+              <section class="progress-module module-card">
+                <div class="module-header">
+                  <span>Track Position</span>
+                  <div class="time-row">
+                    <span id="current-time">0:00</span>
+                    <span id="total-time">0:00</span>
+                  </div>
+                </div>
+                <div class="mixer-progress" id="progress-track" aria-label="Song progress">
+                  <div class="mixer-progress-lane"></div>
+                  <div class="progress-fill" id="progress-fill"></div>
+                  <div class="progress-glow" id="progress-glow"></div>
+                  <div class="progress-thumb" id="progress-thumb"></div>
+                </div>
+                <div class="meter-row">
+                  <span>Beat Wave</span>
+                  <div class="micro-wave" id="micro-wave" aria-hidden="true"></div>
+                </div>
+              </section>
+
+              <section class="eq-module module-card">
+                <div class="module-header">
+                  <span>EQ Section</span>
+                  <span>Glow Mode</span>
+                </div>
+                <div class="knob-row">
+                  <button class="eq-knob" data-knob="bass" type="button" aria-label="Bass control">
+                    <span class="knob-face">
+                      <span class="knob-marker"></span>
+                    </span>
+                    <span class="knob-label">Bass</span>
+                  </button>
+                  <button class="eq-knob" data-knob="mid" type="button" aria-label="Mid control">
+                    <span class="knob-face">
+                      <span class="knob-marker"></span>
+                    </span>
+                    <span class="knob-label">Mid</span>
+                  </button>
+                  <button class="eq-knob" data-knob="treble" type="button" aria-label="Treble control">
+                    <span class="knob-face">
+                      <span class="knob-marker"></span>
+                    </span>
+                    <span class="knob-label">Treble</span>
+                  </button>
+                </div>
+              </section>
+
+            </div>
+
+            <div class="transport transport-panel">
+              <button id="prev-btn" class="control-btn" aria-label="Previous song">Prev</button>
+              <button id="play-btn" class="control-btn play-btn" aria-label="Play or pause song">
+                <span id="play-label">Play</span>
+              </button>
+              <button id="next-btn" class="control-btn" aria-label="Next song">Next</button>
+            </div>
+
+            <div class="show-toggle-panel">
+              <div class="show-toggle-copy">
+                <span class="show-toggle-label">Show FX</span>
+                <span class="show-toggle-hint">Concert lasers and confetti</span>
+              </div>
+              <button
+                id="show-fx-btn"
+                class="show-fx-btn"
+                type="button"
+                aria-pressed="false"
+                aria-label="Toggle concert effects"
+              >
+                <span class="show-fx-dot"></span>
+                <span id="show-fx-label">Off</span>
+              </button>
+            </div>
+
+            <div class="track-list" id="track-list"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+    <audio id="audio-player" preload="metadata" crossorigin="anonymous"></audio>
+    <script src="./script.js"></script>
+  </body>
+</html>
